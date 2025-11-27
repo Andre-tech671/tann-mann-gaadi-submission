@@ -1,0 +1,17 @@
+tann-mann-gaadi-submission/
+├── frontend/                     # ⚛️ React Application (Presentation Layer)
+│   ├── src/
+│   ├── package.json
+│   └── ... 
+│
+├── backend-service/              # ⚙️ Node.js/Express Application (Application Logic Layer)
+│   ├── .env                      # Environment Variables (DB credentials)
+│   ├── index.js                  # Express App, API Route, and DB Connection
+│   ├── package.json
+│   └── ... 
+│
+├── **[PostgreSQL Database]** # 💾 Data Layer (External Component)
+│   └── **tann_mann_db** # The actual running database instance
+│       └── **submissions table** # The table created by index.js initialization
+│
+└── README.md                     # Instructions for the Reviewer

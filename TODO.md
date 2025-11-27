@@ -1,0 +1,1 @@
+- [x] Create comprehensive README.md file at root directory with project overview, features, tech stack, installation, usage, API endpoints, etc.
